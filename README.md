@@ -1,3 +1,3 @@
-# Ajitkumar...000
-this is my first git repository
-Author- Ajit kumar
+Ajitraj...000
+this is my first git repositry
+Author-Ajit kumar
